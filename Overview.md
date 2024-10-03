@@ -80,9 +80,3 @@ The iteration loop within the `main.py` script manages the CARLA server, killing
 segmentation fault errors that sometimes happen with CARLA. **Make sure to check if the path to CARLA in the 
 `init_carla()` function is correct.** The iteration loop also accounts for common execution bugs with the simulator,
 such as errors spawning walkers or simulations that end up running indefinitely.
-
-## Other tutorials
-
-* [Data structure](data_structure)
-* [Annotations](annotations)
-* [Scenarios](scenarios)
