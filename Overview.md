@@ -1,5 +1,3 @@
-# Overview
-
 Adver-City was built with [CARLA v0.9.12](https://carla.readthedocs.io/en/0.9.12/) and 
 [OpenCDA](https://opencda-documentation.readthedocs.io/en/latest/). If you wish to make any modifications to Adver-City,
 please make sure to check the documentation for CARLA and OpenCDA beforehand, to get acquainted to how they work and
